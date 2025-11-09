@@ -1,0 +1,105 @@
+#part1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    width: 100%;
+}
+#img1{
+    width: 10%;
+}
+#h1{
+    font-size: 2em;
+    color: rgb(39, 57, 35);
+}
+#part2{
+    background-color: rgb(56, 51,51);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+#part2 ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-self: center;
+}
+#part2 a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    padding: 10px 20px;
+
+}
+#part2 a:hover{
+    background-color: rgb(177, 176, 170);
+    color: rgb(39, 57, 35);
+    border-radius: 50px;
+    padding: 10px 20px;
+}
+#part3{
+    background-image: url(eat0.jpg);
+    border-radius: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    font-size: 1em;
+    font-weight: bold;
+    background-size: cover;
+    flex-direction: column;
+    background-position: center;
+    display: flex;
+    height: 180px;
+}
+#part4{
+    margin-top: 20px;
+
+} 
+img{
+    width: 100%;
+    right: 80%;
+}
+#part5{
+float: left;
+width: 25%;
+height: 400px;
+margin-left: 20px;
+border: 1px solid rgb(250, 216, 142);
+border-radius: 20px;
+background-size: cover;
+color: rgb(0, 0 ,0);
+margin-top: 15px;
+margin-bottom: 30px;
+margin-left: 20px;
+background: linear-gradient(to right, #f8df8b);
+padding: 10px;
+box-sizing: content-box;
+align-items: center;
+}
+h2{
+    text-align: center;
+    color: rgb(39, 57, 35);
+    font-size: 1.5em;
+}
+#container{
+    display: flex;
+}
+footer{
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+@media screen and (max-width:400px){
+    body{
+        width: 90%;
+    }
+    header{
+        width: 90%;
+        position: ;
+        background-color: white;
+    }
+    
+}
